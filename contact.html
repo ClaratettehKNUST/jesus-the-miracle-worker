@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Share a prayer request with Jesus the Miracle Worker. A demonstration prayer request form for a student web development project.">
+  <title>Prayer &amp; Contact | Jesus the Miracle Worker</title>
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html"><span class="logo-cross" aria-hidden="true">&#10013;</span> Jesus the Miracle Worker</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="miracles.html">Miracles</a></li>
+          <li><a href="contact.html" aria-current="page">Prayer &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container narrow text-center">
+        <p class="eyebrow">Prayer &amp; Contact</p>
+        <h1 id="page-title">Share Your Prayer Request</h1>
+        <p class="lead">Whatever you are carrying today &mdash; illness, worry, grief, family needs or thanksgiving &mdash; you are welcome here.</p>
+        <blockquote class="inline-verse">
+          <p>&ldquo;Come to me, all you who are weary and burdened, and I will give you rest.&rdquo;</p>
+          <footer><cite>Matthew 11:28 (NIV)</cite></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-title">
+      <div class="container form-layout">
+        <div class="form-card">
+          <h2 id="form-title">Prayer Request</h2>
+          <p class="form-intro">Whatever you are going through, you are welcome to share your prayer request with us. Every request matters.</p>
+
+          <div class="notice" role="note">
+            <strong>Please note:</strong> This is a student demonstration form. Your request is checked in your browser but is <strong>not sent, emailed or stored</strong> because no backend service is connected.
+          </div>
+
+          <p class="required-note">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+          <form id="prayer-form" novalidate>
+            <div class="form-group">
+              <label for="full-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="full-name" name="fullName" autocomplete="name" required minlength="2" aria-describedby="full-name-error">
+              <p class="error-message" id="full-name-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+              <p class="hint" id="email-hint">For example: name@example.com</p>
+              <p class="error-message" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Prayer request category <span class="req" aria-hidden="true">*</span></label>
+              <select id="category" name="category" required aria-describedby="category-error">
+                <option value="">Please choose a category</option>
+                <option value="healing">Healing</option>
+                <option value="family">Family and relationships</option>
+                <option value="guidance">Guidance and direction</option>
+                <option value="provision">Provision and finances</option>
+                <option value="comfort">Comfort and grief</option>
+                <option value="thanksgiving">Thanksgiving and praise</option>
+                <option value="other">Other</option>
+              </select>
+              <p class="error-message" id="category-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your prayer request <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="6" required minlength="10" aria-describedby="message-hint message-error"></textarea>
+              <div class="message-meta">
+                <p class="hint" id="message-hint">At least 10 characters, up to 1000.</p>
+                <p class="char-count" id="message-count" aria-hidden="true">0 / 1000</p>
+              </div>
+              <p class="error-message" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
+              <label for="consent">I understand that this is a demonstration form and that my prayer request will not be sent, emailed or stored. <span class="req" aria-hidden="true">*</span></label>
+              <p class="error-message" id="consent-error" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn btn-navy btn-block">Submit Prayer Request</button>
+          </form>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+        </div>
+
+        <aside class="side-card" aria-labelledby="encourage-title">
+          <h2 id="encourage-title">Take Heart</h2>
+          <p>Prayer is simply talking with God. You do not need special words &mdash; He listens to an honest heart.</p>
+          <blockquote>
+            <p>&ldquo;Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.&rdquo;</p>
+            <footer><cite>Philippians 4:6 (NIV)</cite></footer>
+          </blockquote>
+          <p>Find encouragement in the stories of what Jesus has done.</p>
+          <a class="btn btn-gold" href="miracles.html">Read the Miracle Stories</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-logo">Jesus the Miracle Worker</p>
+        <p class="footer-tagline">Discover His Miracles. Experience His Love. Find Hope in Him.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="miracles.html">Miracles</a></li>
+          <li><a href="contact.html">Prayer &amp; Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2 class="footer-heading">About This Site</h2>
+        <p>A Web Development Capstone Project built with HTML5, CSS3 and JavaScript. Scripture quotations are from the New International Version (NIV).</p>
+      </div>
+    </div>
+    <div class="creator-credit">
+      <h2 class="visually-hidden">Website Creator</h2>
+      <p class="creator-name">Website created by <strong>Clara Tetteh</strong> &middot; Website Designer &amp; Creator</p>
+      <p class="creator-contact">Email: <a href="mailto:claratetteh158@gmail.com">claratetteh158@gmail.com</a> <span class="sep" aria-hidden="true">&middot;</span> Phone: <a href="tel:+233599530631">059 953 0631</a></p>
+    </div>
+    <p class="copyright">&copy; 2026 Jesus the Miracle Worker. Student capstone project.</p>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" hidden>&#8593;</button>
+  <script src="js/script.js"></script>
+</body>
+</html>

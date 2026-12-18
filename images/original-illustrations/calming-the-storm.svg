@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">Storm clouds parting above a small boat as light breaks through</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2236"/><stop offset="1" stop-color="#3b5a86"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<g fill="#f3d27a" opacity=".35"><path d="M300 60 L240 300 H360Z"/></g><circle cx="300" cy="60" r="34" fill="#f3d27a"/>
+<g fill="#4a5568"><circle cx="90" cy="70" r="50"/><circle cx="160" cy="55" r="55"/><circle cx="220" cy="80" r="40"/><circle cx="380" cy="80" r="40"/><circle cx="440" cy="55" r="55"/><circle cx="515" cy="70" r="50"/></g>
+<path d="M150 120 l-20 40 h18 l-14 36" fill="none" stroke="#f3d27a" stroke-width="4" opacity=".7"/>
+<path d="M0 290 Q75 250 150 290 T300 290 T450 290 T600 290 V400 H0Z" fill="#14284a"/>
+<g fill="#0b1a33"><path d="M220 280 Q300 310 380 280 L362 304 Q300 325 238 304Z"/><path d="M297 278 V190 L345 274Z" fill="#c9b99a"/></g>
+<path d="M0 330 Q75 310 150 330 T300 330 T450 330 T600 330 V400 H0Z" fill="#0b1a33"/>
+</svg>

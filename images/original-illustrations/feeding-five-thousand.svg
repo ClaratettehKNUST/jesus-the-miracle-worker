@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">A basket holding five loaves and two fish</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c3560"/><stop offset="1" stop-color="#3f6b5a"/></linearGradient></defs>
+<rect width="600" height="400" fill="url(#bg)"/><circle cx="470" cy="90" r="40" fill="#f3d27a" opacity=".9"/>
+<path d="M0 300 Q150 260 300 290 T600 280 V400 H0Z" fill="#2f5446"/>
+<g fill="#d9a85b" stroke="#8a5a22" stroke-width="3"><ellipse cx="225" cy="200" rx="45" ry="28"/><ellipse cx="300" cy="185" rx="48" ry="30"/><ellipse cx="375" cy="200" rx="45" ry="28"/><ellipse cx="262" cy="220" rx="42" ry="24"/><ellipse cx="338" cy="220" rx="42" ry="24"/></g>
+<g fill="#9fb4c7" stroke="#4b6178" stroke-width="3"><path d="M190 240 Q230 215 270 240 Q230 262 190 240Z M270 240 l20 -14 v28Z"/><path d="M410 240 Q370 215 330 240 Q370 262 410 240Z M330 240 l-20 -14 v28Z"/></g>
+<path d="M160 240 H440 L410 340 H190Z" fill="#a06b2d" stroke="#6b4316" stroke-width="4"/>
+<g stroke="#6b4316" stroke-width="3"><path d="M170 270 H430"/><path d="M180 300 H420"/><path d="M230 240 L240 340"/><path d="M300 240 V340"/><path d="M370 240 L360 340"/></g>
+</svg>

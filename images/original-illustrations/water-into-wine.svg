@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="t"><title id="t">Six stone water jars, the nearest filled with wine</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14284a"/><stop offset="1" stop-color="#2b4774"/></linearGradient><radialGradient id="g" cx=".5" cy=".3" r=".6"><stop offset="0" stop-color="#f3d27a" stop-opacity=".45"/><stop offset="1" stop-color="#f3d27a" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="400" fill="url(#bg)"/><rect width="600" height="400" fill="url(#g)"/>
+<rect y="320" width="600" height="80" fill="#0e1d36"/>
+<g fill="#cdbfa3" stroke="#8c7c5f" stroke-width="3">
+<path d="M60 330 Q40 250 70 200 H120 Q150 250 130 330Z"/><path d="M150 330 Q130 240 165 185 H215 Q250 240 230 330Z"/>
+<path d="M370 330 Q350 240 385 185 H435 Q470 240 450 330Z"/><path d="M470 330 Q450 250 480 200 H530 Q560 250 540 330Z"/>
+<path d="M250 340 Q220 230 265 160 H335 Q380 230 350 340Z"/></g>
+<ellipse cx="300" cy="162" rx="35" ry="9" fill="#7a1f3d" stroke="#8c7c5f" stroke-width="3"/>
+<g fill="none" stroke="#f3d27a" stroke-width="2" opacity=".8"><path d="M300 140 v-30"/><path d="M280 145 l-15 -22"/><path d="M320 145 l15 -22"/></g>
+</svg>
